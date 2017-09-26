@@ -11,6 +11,7 @@ Go to folder where the workenv.yml is located (GitHub folder or other). To do th
 Enter the following command and wait for a while:
 `conda env create workenv.yml`
 This will create a common environment that we can all work from. This means we will all have the same libraries in this environment so we can call common commands that will work across all of our computers.
+When you finish make sure you have the environment on your computer: `conda env list`
 
 3. Lets play around with GitHub so that we can collaborate.
 If you want a more in depth/different form of tutorial, looks here: https://geohackweek.github.io/Introductory/03-git-tutorial/
