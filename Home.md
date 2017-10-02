@@ -9,7 +9,7 @@ If you don't know the difference between 3.6 and 2.7, download 3.6 for whatever 
 2. Set up an environment (this may take a while to download).
 Go to folder where the workenv.yml is located (GitHub folder or other). To do this use the commands `ls` to see the contents of folders, use `pwd` to see your current folder/directory, and use `cd` to change directories i.e. `cd home/library/` or `cd ../` to go up a directory.
 Enter the following command and wait for a while:
-`conda env create workenv.yml`
+`condo env create -f=/path/to/workenv.yml`
 This will create a common environment that we can all work from. This means we will all have the same libraries in this environment so we can call common commands that will work across all of our computers.
 When you finish make sure you have the environment on your computer: `conda env list`
 
